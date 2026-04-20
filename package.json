@@ -1,0 +1,28 @@
+{
+  "name": "kimi2api",
+  "version": "1.0.0",
+  "description": "Kimi Web to OpenAI API compatible proxy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "cross-env CHAT_DETAIL_LOG=true nodemon server.js",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "keywords": ["kimi", "openai", "api", "proxy"],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "hono": "^4.7.0",
+    "@hono/node-server": "^1.14.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "nodemon": "^3.1.14",
+    "wrangler": "^4.0.0"
+  }
+}

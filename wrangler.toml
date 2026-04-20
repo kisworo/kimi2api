@@ -1,0 +1,11 @@
+name = "kimi2api"
+main = "index.js"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Set secrets via CLI (don't put tokens here):
+#   wrangler secret put KIMI_TOKEN
+#   wrangler secret put API_TOKENS
+
+[vars]
+# ENABLE_SEARCH = "true"
